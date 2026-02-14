@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade</title>
+</head>
+
+<body>
+
+    <a href="./aula04_midia.html" >   <button> Voltar </button>  </a>
+    
+    <form onsubmit="cadastrar()" >
+
+        <p> Nome completo: </p>
+        <input class="inputNome" required minlength="10" />
+
+        <p> E-mail </p>
+        <input class="inputEmail" required type="email" />
+
+        <p> Idade </p>
+        <input class="inputIdade" required type="number" />
+
+        <p> Data de Nascimento </p>
+        <input class="inputDataNascimento" required type="date" />
+
+        <p> Telefone </p>
+        <input class="inputTelefone" required type="tel" />
+
+        <p> Estado: </p>
+        <select class="inputEstado" required >
+
+            <option> São Paulo </option>
+            <option> Rio de janeiro </option>
+            <option> Minas Gerais </option>
+            <option> Amazonas </option>
+
+        </select>
+
+        <p> Observações: </p>
+        <textarea class="inputObs" rows="5" cols="40" > </textarea>
+
+        <br/><br/>
+
+        <button> Cadastrar </button>
+        
+    </form>
+
+    <script>
+
+        function cadastrar(){
+
+            let nome = document.querySelector(".inputNome").value
+            let email = document.querySelector(".inputEmail").value
+            let idade = document.querySelector(".inputIdade").value
+            let data_nascimento = document.querySelector(".inputDataNascimento").value
+            let telefone = document.querySelector(".inputTelefone").value
+            let estado = document.querySelector(".inputEstado").value
+            let obs = document.querySelector(".inputObs").value
+
+            alert(" Nome: " + nome + "\nEmail: " + email + "\nIdade: " + idade + "\nData de Nascimento: " + data_nascimento + "\n Telefone: " + telefone + "\n Estado: " + estado + "\n Observações: " + obs)
+
+        }
+
+    </script>
+
+</body>
+
+</html>

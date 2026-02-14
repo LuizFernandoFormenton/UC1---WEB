@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1> Gerenciador de usuários </h1>
+    <p> Encontre os usuário cadastrador, crie um novo, altere ou remova. </p>
+
+    <hr/>
+
+    <h2> Cadastrar </h2>
+
+    <form onsubmit="salvar(event)" > 
+
+        <label> 
+
+            Digite o nome do usuário 
+            <br/>
+            <input class="inputNome" placeholder="Digite seu nome..." /> 
+            
+        </label>
+        <br/> <br/>
+        <label> 
+
+            Digite o email
+            <br/>
+            <input class="inputEmail" placeholder="Digite seu email..." /> 
+            
+        </label>
+        <br/> <br/>
+        <label> 
+
+            Digite a sua senha
+            <br/>
+            <input class="inputSenha" type="password" placeholder="Digite sua senha..." /> 
+
+            <br/><br/>
+
+            <button> Salvar </button>
+            <button type="reset" > Cancelar </button>
+            
+        </label>
+
+    </form>
+
+    <hr/>
+
+    <h2> Listagem </h2>
+
+    <table class="tabelaListagem" border="" >
+
+        <tr>
+
+            <td> <strong> Nome </strong> </td>
+            <td> <strong> Email </strong> </td>
+            <td> <strong> Senha </strong> </td>
+
+        </tr>
+        <tr>
+
+            <td>  </td>
+            <td>  </td>
+            <td>  </td>
+
+        </tr>
+
+    </table>
+
+    <script>
+
+        function salvar(e){
+
+            let nome = document.querySelector(".inputNome").value
+            let email = document.querySelector(".inputEmail").value
+            let senha = document.querySelector(".inputSenha").value
+
+            // alert(`Nome: ${nome} \nEmail: ${email} \nSenha: ${senha}`)
+
+            let conteudo_tabela = `
+            
+            <tr>
+
+                <td> ${nome} </td>
+                <td> ${email} </td>
+                <td> ${senha} </td>
+
+            </tr>
+            
+            `
+            event.preventDefault(e)
+            document.querySelector(".tabelaListagem").innerHTML += conteudo_tabela
+        }
+
+    </script>
+
+</body>
+</html>

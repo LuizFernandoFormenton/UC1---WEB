@@ -1,0 +1,21 @@
+body{
+
+    text-align: center;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p{
+    color: palevioletred;
+}
+
+h1{
+    
+    color: red;
+    background-color: black;
+}
+
+.p1{
+
+    color: aquamarine;
+}

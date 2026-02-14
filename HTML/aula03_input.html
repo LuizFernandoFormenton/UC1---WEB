@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1> Inputs </h1>
+    <p> Como criar campos de interação com o usuário. </p>
+
+    <hr/>
+
+    <form onsubmit="salvar()" >
+
+        <p> Digite seu nome: </p>
+        <input class="inputNome" minlength="5" required />
+    
+        <p> Digite sua senha: </p>
+        <input class="inputSenha" type="password" required />
+    
+        <br/>
+        <br/>
+    
+        <button> Salvar </button>
+
+    </form>
+
+    
+    <script> 
+
+        function salvar(){
+
+            let nome = document.querySelector(".inputNome").value //"Value" pega a informação que esta dentro do input
+            let senha = document.querySelector(".inputSenha").value
+
+            
+            if ( senha == 123 ) {
+
+                alert("Logado com sucesso!!")
+                
+            } else {
+
+                alert("Senha incorreta! Tente novamente")
+            }
+            
+            
+        }
+
+    </script>
+
+</body>
+</html>

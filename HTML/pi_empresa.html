@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresas</title>
+
+</head>
+
+<body>
+
+    <h1> Gerenciamento de Empresas </h1>
+    <p> Encontre os comercios cadastrados, adicione um comercio, remova ou altere.  </p>
+
+    <hr/>
+
+    <h2> Cadastre a sua Empresa </h2>
+
+    <form onsubmit="cadastrar(event)" >
+
+        <label>
+
+            Digite o nome da sua empresa:
+            <br/>
+            <input class="inputEmpresa" />
+
+        </label>
+        
+        <br/><br/>
+
+        <label>
+
+            Digite o telefone:
+            <br/>
+            <input class="inputTelefone" />
+
+        </label>
+
+        <br/><br/>
+
+        <label>
+
+            Digite o e-mail:
+            <br/>
+            <input type="email" class="inputEmail" />
+
+        </label>
+
+        <br/><br/>
+
+        <label>
+
+            Digite o endereço:
+            <br/>
+            <input class="inputEndereco" />
+
+        </label>
+
+        <br/><br/>
+
+        <label>
+
+            Digite o bairro:
+            <br/>
+            <input class="inputBairro" />
+
+        </label>
+
+        <br/><br/>
+
+        <label>
+
+            Digite a cidade:
+            <br/>
+            <input class="inputCidade" />
+
+        </label>
+
+        <br/><br/>
+
+        <label>
+
+            Digite o estado:
+            <br/>
+            <input class="inputEstado" />
+
+        </label>
+
+         <br/><br/>
+
+         <label>
+
+            Adicione uma imagem:
+            <br/>
+            <input class="inputImagem" type="file" />  
+
+         </label>
+
+         <br/><br/>
+
+         <label>
+            Escolha sua categoria:
+            <br/>
+            <select class="categorias" >
+
+                <option> Resturante </option>
+                <option> Lachonete </option>
+                <option> Moda </option>
+                <option> Eletronicos </option>
+                <option> Saude e Bem-estar </option>
+                <option> Supermercados </option>
+
+            </select>
+
+            <p> Descrição </p>
+            <textarea class="descricao" rows="5" cols="40" ></textarea>
+
+            <br/><br/>
+
+            <button> Cadastrar </button>
+            <button type="reset" > Cancelar </button>
+
+         </label>
+
+         <br/><br/>
+
+
+    </form>
+
+    <hr/>
+
+    <h2> Listagem </h2>
+
+    <table class="tabelaListagem" border="" > 
+
+        <tr> 
+
+            <td> <strong> Nome </strong> </td>
+            <td> <strong> Telefone </strong> </td>
+            <td> <strong> E-mail </strong> </td>
+            <td> <strong> Endereço</strong> </td>
+            <td> <strong> Bairro </strong> </td>
+            <td> <strong> Cidade </strong> </td>
+            <td> <strong> Estado </strong> </td>
+            <td> <strong> Imagem </strong> </td>
+            <td> <strong> Categoria </strong> </td>
+            <td> <strong> Descrição </strong> </td>
+
+        </tr>
+
+    </table>    
+    <table> 
+
+        <tr> 
+            <td>  </td>
+            <td>  </td>
+            <td>  </td>
+            <td>  </td>
+            <td>  </td>
+            <td>  </td>
+            <td>  </td>
+        </tr>
+
+    </table>    
+
+    <script>
+
+        function cadastrar(e){
+
+            let nome_empresa = document.querySelector(".inputEmpresa").value
+            let telefone = document.querySelector(".inputTelefone").value
+            let email = document.querySelector(".inputEmail").value
+            let endereco = document.querySelector(".inputEndereco").value
+            let bairro = document.querySelector(".inputBairro").value
+            let cidade = document.querySelector(".inputCidade").value
+            let estado = document.querySelector(".inputEstado").value
+            let imagem = document.querySelector(".inputImagem").value
+            let categoria = document.querySelector(".categorias").value
+            let descricao = document.querySelector(".descricao").value
+
+            let tabela_listagem = `
+            
+                <tr> 
+
+                    <td> ${nome_empresa} </td>
+                    <td> ${telefone} </td>
+                    <td> ${email} </td>
+                    <td> ${endereco} </td>
+                    <td> ${bairro} </td>
+                    <td> ${cidade} </td>
+                    <td> ${estado} </td>
+                    <td> ${imagem} </td>
+                    <td> ${categoria} </td>
+                    <td> ${descricao} </td>
+
+                </tr>
+            
+            `
+                event.preventDefault(e)
+                document.querySelector(".tabelaListagem").innerHTML += tabela_listagem
+
+        }
+
+    </script>
+    
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1> Funções! </h1>
+    
+    <p>  Como criar Funções em Js e misturar com HTML </p>
+
+    <button onclick= "monstrarMensagem()" > Mostrar mensagem </button>
+
+    <button onclick= "monstrarSalario()" > Mostrar Salário </button>
+
+    <button onclick= "outraMensagem()" > Mostrar outra mensagem rs </button>
+
+    <script>
+
+        function monstrarMensagem(){
+
+            let nome = "Bigku";
+            alert("Seja bem vindo, " + nome)
+        }
+
+        function monstrarSalario(){
+
+            let salario = 1500;
+            let bonus = 200
+            let inss = 30
+            let total = salario + bonus - inss
+
+            alert("O salário é de R$" +salario + " e o bonus é de R$" + bonus + "\nPorem será descontado R$" + inss + " do inss\n\n Total a Receber: R$"+ total)
+        }
+
+        function outraMensagem(){
+            
+           let nome = prompt("Digite o seu nome:")
+           
+           if( nome == null || nome == "" || nome.length <= 2 ){
+
+            alert("Nome inválido, digite novamente...")
+            outraMensagem()
+            return
+
+           }
+
+           alert("Olá, " + nome)
+           
+        }
+
+    </script>
+
+</body>
+</html>

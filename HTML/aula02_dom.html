@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1> DOM </h1>
+
+    <p> Maniupular HTML utilizando Js </p>
+
+    <hr/>
+
+    <!-- esse "class" é uma classe que meio que da um nome pro "p", dessa maneira eu consigo idenfica-lo, como se fosse uma etiqueta -->
+    <p class="textoMensagem" > Aqui aparecerá uma mensagem </p>
+    <button onclick="trocarMensagem()" > Trocar mensagem </button>
+
+    <hr/>
+
+    <p class="adicionarMensagem" >  </p>
+    <button onclick="adicionarMensagem()" > 🌞 </button>
+    <button onclick="adicionarMensagem2()" > 🌙 </button>
+
+    <script>
+
+        function trocarMensagem(){
+
+            let mensagem = "Troquei a mensagem"
+            document.querySelector(".textoMensagem").innerHTML += mensagem
+
+        }
+
+        function adicionarMensagem(){
+
+            let sol = "Bom Dia!"
+            document.querySelector(".adicionarMensagem").innerHTML = sol
+
+        }
+
+        function adicionarMensagem2(){
+
+            let lua = "Boa Noite"
+            document.querySelector(".adicionarMensagem").innerHTML = lua //comandinho que pode maniupular o HTML
+
+        }
+
+    </script>
+
+</body>
+</html>
